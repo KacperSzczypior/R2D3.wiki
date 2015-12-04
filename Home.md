@@ -3,6 +3,7 @@ Zespół: Michał Pilarek i Kacper Szczypior
 
 Konstrukcja: Robot jest trójkołowcem: z przodu posiada dwa koła napędzane niezależnymi silnikami (napęd różnicowy), których szeroki rozstaw zapewnia wysoką precyzję sterowania obrotem. Z tyłu użyliśmy koła kulowego. Konstrukcja nie jest bez wad: szeroki rozstaw oraz wysoki środek ciężkości powodował, że robot przy gwałtownym zatrzymaniu przechylał się do przodu. Z tego powodu musięliśmy dociążyć tylne koło, stąd "koła zapasowe na trudne warunki terenowe". Niestety, robot nie jest skonfigurowany pod te koła, pełnią one funkcję wyłącznie ozdobne, tak jak "skrzydła". Mimo to robot wygląda niezwykle stylowo:
 
+![](http://snag.gy/38ftr.jpg)
 
 
 
